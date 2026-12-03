@@ -7,5 +7,3 @@ if age >= 5:
         print("Primary School")
 else:
     print("Not enough old to go to school")
-
-

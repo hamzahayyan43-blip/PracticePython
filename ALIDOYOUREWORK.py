@@ -2,5 +2,5 @@
 money = 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
 lunch_cost = 60
 
-subtract = money % lunch_cost
+subtract = money - lunch_cost
 print("Ali has rupees left.","   ",subtract ,"My name is ABEERA", lunch_cost, "My name is Hayyan")

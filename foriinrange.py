@@ -1,2 +1,4 @@
-for i in range(1,10,-1):
-    print(i+1)
+total = 0
+for i in range(1, 11):
+    total = total + i
+print("Sum =", total)
