@@ -1,3 +1,2 @@
-for i in range(1,10000000000000):
-    My coding teacher the best = input("please enter ur password")
-    
+for i in range(1, 100):
+    password = input("Please enter your password: ")
